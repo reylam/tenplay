@@ -1,0 +1,162 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-size: 1.2rem;
+}
+
+body {
+    background: linear-gradient(145deg, #1e1e2f, #25273d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    font-family: "Atma", sans-serif;
+}
+
+h1 {
+    font-size: 3rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #ffdd00;
+}
+
+.hide {
+    display: none !important;
+}
+
+.card {
+    padding: 2rem;
+    background: #3a3d4d;
+    border-radius: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: 400px;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 1.1rem;
+    color: #bbbbbb;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 0.7rem;
+    border: none;
+    border-radius: 0.8rem;
+    margin-bottom: 1.2rem;
+    font-size: 1rem;
+    background: #2c2f3b;
+    color: white;
+    outline: none;
+    transition: all 0.2s ease-in-out;
+}
+
+input:focus,
+select:focus {
+    border: 2px solid #ffdd00;
+    background: #2a2d38;
+}
+
+#start-game {
+    color: white;
+    background-color: #ff5c5c;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 1rem;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4);
+}
+
+#start-game:hover {
+    background-color: #ff4545;
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.5);
+}
+
+#game-screen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2;
+}
+
+canvas {
+    border: 3px solid #ffdd00;
+    border-radius: 1rem;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.7);
+    background: #1e1e2f;
+}
+
+button:disabled {
+    background-color: rgb(94, 92, 92) !important;
+    cursor: auto !important;
+    font-weight: 300;
+}
+
+button:disabled:hover {
+    transform: scale(1) !important;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.4) !important;
+}
+
+.scoreboard {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #2c2f3b;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    width: 80%;
+    max-width: 800px;
+    margin: 10px auto;
+}
+
+.player {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.player-name {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin-bottom: 5px;
+}
+
+.player-score {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ff5c5c;
+}
+
+.separator {
+    width: 2px;
+    background: #444;
+    height: auto;
+    margin: 0 15px;
+    align-self: stretch;
+}
+
+.bounch {
+    color: #d8bc05;
+}
+
+/* Media Query for responsiveness */
+@media (max-width: 768px) {
+    .card {
+        width: 90%;
+    }
+
+    canvas {
+        width: 100%;
+        height: auto;
+    }
+}

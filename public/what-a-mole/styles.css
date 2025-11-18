@@ -1,0 +1,53 @@
+body {
+    background-color: #1d2649; /* Background utama */
+    color: #ffffff; /* Warna teks */
+    font-family: "Arial", sans-serif; /* Sesuaikan dengan style dashboard */
+    margin: 0;
+    padding: 0;
+}
+
+.grid {
+    width: 606px;
+    height: 606px;
+    display: flex;
+    flex-wrap: wrap;
+    margin: 20px auto;
+    border-radius: 15px; /* Membulatkan grid */
+    background-color: #2c365d; /* Background grid */
+    padding: 10px;
+}
+
+.square {
+    height: 180px; /* Sesuaikan dengan padding grid */
+    width: 180px;
+    margin: 10px;
+    border-radius: 10px; /* Membulatkan kotak */
+    background-color: #394a78; /* Warna dasar kotak */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.3s ease;
+}
+
+.square:hover {
+    background-color: #4b5a92; /* Warna hover */
+    cursor: pointer;
+}
+
+.mole {
+    background-size: cover;
+    background-position: center;
+   
+}
+
+h2 {
+    text-align: center;
+    margin: 10px 0;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+#score,
+#time-left {
+    color: #ffcc00; /* Warna kuning untuk angka */
+}
